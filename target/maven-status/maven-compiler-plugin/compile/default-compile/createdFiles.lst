@@ -1,0 +1,9 @@
+com\bugtracker\UpdateBugStatusServlet.class
+com\bugtracker\AssignDeveloperServlet.class
+com\bugtracker\LoginServlet.class
+com\bugtracker\DBConnection.class
+com\bugtracker\GetReportedBugsServlet.class
+com\bugtracker\LogoutServlet.class
+com\bugtracker\RegisterServlet.class
+com\bugtracker\GetReportedBugsServlet$BugReport.class
+com\bugtracker\ReportBugServlet.class
